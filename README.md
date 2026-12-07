@@ -1,19 +1,15 @@
-# 🎈 Blank app template
+# 📦 Vale de salida de almacén
 
-A simple Streamlit app template for you to modify!
+App de Streamlit para llenar e imprimir vales de salida de almacén.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+- **Logo:** sube el logo de tu empresa (PNG, JPG, SVG o WEBP). Si no subes uno, aparece un recuadro de ejemplo.
+- **Uno o varios días:** el vale puede servir para un solo día o para un rango de fechas (con opción de contar solo días hábiles, hasta 31 días). Un vale de varios días incluye un **registro de salidas por día**: un renglón por fecha para anotar hora, artículos o cantidad y las firmas de almacén, de quien recibe y de vigilancia.
+- Folio, solicitante, departamento, centro de costo, destino, vehículo, motivo de salida, con o sin retorno, tabla de materiales y firmas.
+- Lo descargas como HTML listo para imprimir en tamaño carta o guardar como PDF desde el navegador.
 
-### How to run it on your own machine
+### Cómo correrlo
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
-   ```
-
-2. Run the app
-
-   ```
-   $ streamlit run streamlit_app.py
-   ```
+```
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
