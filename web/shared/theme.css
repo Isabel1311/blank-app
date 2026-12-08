@@ -1,0 +1,49 @@
+/*
+ * Identidad visual de ORDENA
+ * ---------------------------------------------------------------
+ * Este es el ÚNICO lugar donde se definen los colores de marca.
+ * La app de campo, la vista de Ordena y el PDF los leen de aquí.
+ * Sustituye los valores HEX por los colores oficiales de Ordena
+ * (usa siempre formato #RRGGBB para que el PDF los pueda leer).
+ */
+:root {
+  --brand: #1F3C88;          /* color principal (barras, botones) */
+  --brand-strong: #152A61;   /* principal oscuro (hover, encabezados) */
+  --brand-soft: #E8EEFB;     /* fondo suave del principal */
+  --accent: #F5A524;         /* acento (llamadas de atención, badges) */
+  --accent-soft: #FEF3DC;
+
+  --ok: #1E9E6A;
+  --warn: #E08A00;
+  --danger: #D64545;
+
+  --prio-alta: #D64545;
+  --prio-media: #E08A00;
+  --prio-baja: #1E9E6A;
+
+  --bg: #F4F6FA;
+  --surface: #FFFFFF;
+  --surface-2: #EEF1F6;
+  --text: #16202E;
+  --text-2: #5A6677;
+  --border: #DCE2EB;
+
+  --radius: 16px;
+  --radius-sm: 10px;
+  --shadow: 0 1px 2px rgba(16, 24, 40, .06), 0 4px 14px rgba(16, 24, 40, .06);
+  --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-soft: #1C2742;
+    --accent-soft: #3A2E14;
+    --bg: #0E131C;
+    --surface: #161D29;
+    --surface-2: #1E2735;
+    --text: #E8EDF5;
+    --text-2: #9AA6B8;
+    --border: #2A3445;
+    --shadow: 0 1px 2px rgba(0, 0, 0, .4);
+  }
+}

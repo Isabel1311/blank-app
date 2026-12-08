@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1F3C88">
+  <title>Ordena · Reportes de visita</title>
+  <link rel="icon" href="../campo/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../shared/theme.css">
+  <link rel="stylesheet" href="ordena.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><b>ORDENA</b><span>Reportes de visita</span></div>
+    <div class="buscar"><input id="q" type="search" placeholder="Buscar sucursal, CR, técnico o folio…"></div>
+    <div class="top-acc">
+      <a class="btn ghost light hide-sm" href="../campo/" target="_blank" rel="noopener">App de campo ↗</a>
+      <button class="campana" id="campana" aria-label="Notificaciones">🔔<span id="badge" hidden>0</span></button>
+      <button class="icon light" id="cfg" aria-label="Configuración">⚙︎</button>
+    </div>
+    <div class="notif" id="notif" hidden>
+      <div class="notif-h"><b>Notificaciones</b><button class="link" id="leerTodas">Marcar todas como leídas</button></div>
+      <div id="notifLista"></div>
+    </div>
+  </header>
+  <div class="layout">
+    <aside class="lista">
+      <div class="filtros" id="filtros"></div>
+      <div id="visitas"></div>
+    </aside>
+    <main class="detalle" id="detalle">
+      <div class="vacio"><div>📋</div><p>Selecciona un reporte de visita para consultarlo, compartirlo o relacionar sus folios.</p></div>
+    </main>
+  </div>
+  <script type="module" src="ordena.js"></script>
+</body>
+</html>
